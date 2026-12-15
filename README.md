@@ -4,7 +4,7 @@
 ![Language](https://img.shields.io/badge/Language-C%23-512BD4)
 ![Framework](https://img.shields.io/badge/Framework-.NET-512BD4)
 ![Protocol](https://img.shields.io/badge/Protocol-UDP-blue)
-![Status](https://img.shields.io/badge/Status-In_Development-orange)
+![Status](https://img.shields.io/badge/Status-Completed-brightgreen)
 
 ## Overview
 
@@ -50,7 +50,7 @@ network-based applications.
 
 ## Project Status
 
-This project is currently a work in progress.
-Its primary purpose is to develop a deeper
-understanding of UDP communication and
-network-oriented software development.
+This project is completed and fully functional.
+It demonstrates practical knowledge of UDP communication,
+network programming and modular software development
+in C#.
